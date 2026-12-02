@@ -33,7 +33,7 @@ public class Computer {
     }
 
     public boolean isGamingReady() {
-        return ram >= 16 && gpu != null && !gpu.equalsIgnoreCase("built-in");
+        return ram >= 16 && gpu != null && !gpu.equalsIgnoreCase("встроенная");
     }
 
     public void upgradeRam(int extraGb) {
